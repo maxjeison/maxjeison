@@ -9,7 +9,9 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/max-jeison-prass/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/maxjeison"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/backforend"><img src="https://img.shields.io/badge/Backforend-1B365D?style=flat-square&logo=github&logoColor=white" alt="Backforend" /></a>
+  <a href="https://backforend.com.br"><img src="https://img.shields.io/badge/Backforend-1B365D?style=flat-square&logo=googlechrome&logoColor=white" alt="Backforend Website" /></a>
+  <a href="https://github.com/backforend"><img src="https://img.shields.io/badge/%40backforend-0F2544?style=flat-square&logo=github&logoColor=white" alt="Backforend GitHub" /></a>
+  <a href="https://github.com/eklus"><img src="https://img.shields.io/badge/%40eklus-2E5E8A?style=flat-square&logo=github&logoColor=white" alt="Eklus GitHub" /></a>
   <a href="mailto:maxjeison@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -21,7 +23,7 @@
 
 I architect and lead the delivery of distributed systems — payment gateways, microservices platforms, cloud data pipelines, and governed AI agents. My work sits where **software engineering, DevOps, data, and AI** meet: identifying trade-offs early, reducing cognitive load for teams, and shipping platforms that stay up, scale cleanly, and control costs.
 
-- Currently leading **[Backforend](https://github.com/backforend)** and evolving the **Eklus Engine** (formerly `ralph-engine`) — governed autonomous software engineering with FinOps-aware LLM routing, prompt caching, and hard-sandboxed execution.
+- Currently leading **[Backforend](https://backforend.com.br)** ([@backforend](https://github.com/backforend)) and evolving the **[Eklus Engine](https://github.com/eklus)** *(formerly `ralph-engine`)* — governed autonomous software engineering with FinOps-aware LLM routing, prompt caching, and hard-sandboxed execution.
 - Daily stack: **Java, Go, Python, Node.js, C#, Terraform, AWS, Azure, Apache Iceberg, Delta Lake, Docker/Kubernetes**.
 - Ask me about: **platform engineering, cloud data lakehouses, CI/CD security gates (SAST/DAST), IAM (OAuth2/Keycloak), LGPD governance, and AI FinOps**.
 - Languages: **Portuguese** (native) · **Spanish** (intermediate, B1/B2 — led distributed Brazil/Madrid tech teams) · **English** (A2 speaking / advanced technical reading).
@@ -44,7 +46,9 @@ I architect and lead the delivery of distributed systems — payment gateways, m
 
 #### Backforend & Eklus Ecosystem
 
-- **Eklus Engine** *(formerly `ralph-engine`)* — governed autonomous software engineering engine built in Go and Python: multi-agent orchestration, dynamic skill hierarchy, TDD-driven workflows, FinOps-aware model routing (`1.14B+` tokens processed/optimized as of Sep/2026), and config-driven onboarding. Installable via the [public installer](https://github.com/backforend/ralph-engine-installer).
+Website: **[backforend.com.br](https://backforend.com.br)** · Organizations: **[github.com/backforend](https://github.com/backforend)** · **[github.com/eklus](https://github.com/eklus)**
+
+- **Eklus Engine** *(formerly `ralph-engine` · [@eklus](https://github.com/eklus))* — governed autonomous software engineering engine built in Go and Python: multi-agent orchestration, dynamic skill hierarchy, TDD-driven workflows, FinOps-aware model routing (`1.14B+` tokens processed/optimized as of Sep/2026), and config-driven onboarding. Installable via the [public installer](https://github.com/backforend/ralph-engine-installer).
 - **Monia** — multi-repo personal finance suite spanning mobile (Flutter), APIs (Node.js/TypeORM), an AWS data platform (S3/Glue/Athena/Iceberg), IAM, and an SDK.
 - **Liquidus** — market-making infrastructure focused on low-latency execution.
 
