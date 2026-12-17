@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-labelledby="val-title-light val-desc-light">
+  <title id="val-title-light">How Max Jeison Prass Delivers Value</title>
+  <desc id="val-desc-light">Four engineering pillars — Software, DevOps and Cloud, Data and Lakehouse, and AI and FinOps — connected to a cross-cutting foundation of IAM, Observability, and Enabling Technical Leadership.</desc>
+  <defs>
+    <linearGradient id="vbg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="vbar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="35%" stop-color="#1d4ed8"/>
+      <stop offset="70%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <pattern id="vgrid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1b365d" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="vclip-light">
+      <rect width="900" height="300" rx="14"/>
+    </clipPath>
+    <style><![CDATA[
+      .eyebrow { font: 700 10.5px ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #1b365d; letter-spacing: 1px; }
+      .meta    { font: 500 10px ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #64748b; letter-spacing: 0.6px; }
+      .num     { font: 700 13px ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; opacity: 0.88; }
+      .ctitle  { font: 700 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; letter-spacing: 0.3px; }
+      .csub    { font: 500 10px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #64748b; }
+      .item    { font: 400 10.4px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #334155; }
+      .tag     { font: 700 8.8px ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 0.55px; }
+      .bus-lbl { font: 700 9.4px ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #1b365d; letter-spacing: 0.6px; }
+      .bus-txt { font: 500 10.2px 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #1b365d; }
+      .vflow   { stroke-dasharray: 4 5; animation: vdash 1.8s linear infinite; }
+      .hflow   { stroke-dasharray: 8 10; animation: hdash 3.2s linear infinite; }
+      .pulse   { animation: vpulse 2.2s ease-in-out infinite; }
+      @keyframes vdash  { to { stroke-dashoffset: 18; } }
+      @keyframes hdash  { to { stroke-dashoffset: -36; } }
+      @keyframes vpulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .vflow, .hflow, .pulse { animation: none; }
+      }
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#vclip-light)">
+    <rect width="900" height="300" fill="url(#vbg-light)"/>
+    <rect width="900" height="300" fill="url(#vgrid-light)"/>
+    <rect x="0" y="0" width="900" height="3" fill="url(#vbar-light)"/>
+
+    <circle class="pulse" cx="34" cy="28" r="3.6" fill="#16a34a"/>
+    <text x="46" y="31.5" class="eyebrow">HOW I DELIVER VALUE</text>
+    <text x="872" y="31.5" text-anchor="end" class="meta">ARCHITECTURE • SECURITY • FINOPS</text>
+
+    <!-- Pillar 01: SOFTWARE -->
+    <rect x="28" y="50" width="196" height="174" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.15"/>
+    <rect x="28" y="50" width="196" height="4" rx="2" fill="#0284c7"/>
+    <rect x="42" y="64" width="26" height="24" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1"/>
+    <path d="M 52 71.5 L 47 76.0 L 52 80.5 M 58 71.5 L 63 76.0 L 58 80.5" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="210" y="79" text-anchor="end" class="num" fill="#0284c7">01</text>
+    <text x="42" y="103" class="ctitle">SOFTWARE</text>
+    <text x="42" y="116" class="csub">Distributed APIs</text>
+    <line x1="42" y1="122" x2="210" y2="122" stroke="#cbd5e1" stroke-width="0.8" opacity="0.65"/>
+    <circle cx="44" cy="134.5" r="2" fill="#0284c7"/><text x="52" y="138" class="item">Java (Spring Boot) &amp; Go</text>
+      <circle cx="44" cy="151.0" r="2" fill="#0284c7"/><text x="52" y="154.5" class="item">Node.js, Python &amp; C++</text>
+      <circle cx="44" cy="167.5" r="2" fill="#0284c7"/><text x="52" y="171.0" class="item">Microservices &amp; Kafka</text>
+      <circle cx="44" cy="184.0" r="2" fill="#0284c7"/><text x="52" y="187.5" class="item">Low-latency ISO 8583</text>
+    <rect x="42" y="197" width="168" height="18" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="126.0" y="209.5" text-anchor="middle" class="tag" fill="#0284c7">HIGH CONCURRENCY</text>
+    <!-- Pillar 02: DEVOPS & CLOUD -->
+    <rect x="244" y="50" width="196" height="174" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.15"/>
+    <rect x="244" y="50" width="196" height="4" rx="2" fill="#1d4ed8"/>
+    <rect x="258" y="64" width="26" height="24" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="265" cy="76.0" r="2.4" fill="#1d4ed8"/><circle cx="277" cy="72.0" r="2.4" fill="#1d4ed8"/><circle cx="277" cy="80.0" r="2.4" fill="#1d4ed8"/><path d="M 267.5 76.0 L 274.5 72.0 M 267.5 76.0 L 274.5 80.0" stroke="#1d4ed8" stroke-width="1.4"/>
+    <text x="426" y="79" text-anchor="end" class="num" fill="#1d4ed8">02</text>
+    <text x="258" y="103" class="ctitle">DEVOPS &amp; CLOUD</text>
+    <text x="258" y="116" class="csub">IaC &amp; Global CI/CD</text>
+    <line x1="258" y1="122" x2="426" y2="122" stroke="#cbd5e1" stroke-width="0.8" opacity="0.65"/>
+    <circle cx="260" cy="134.5" r="2" fill="#1d4ed8"/><text x="268" y="138" class="item">Terraform Config-Driven</text>
+      <circle cx="260" cy="151.0" r="2" fill="#1d4ed8"/><text x="268" y="154.5" class="item">Azure DevOps &amp; Actions</text>
+      <circle cx="260" cy="167.5" r="2" fill="#1d4ed8"/><text x="268" y="171.0" class="item">Docker Swarm &amp; K8s</text>
+      <circle cx="260" cy="184.0" r="2" fill="#1d4ed8"/><text x="268" y="187.5" class="item">SAST / DAST &amp; DR</text>
+    <rect x="258" y="197" width="168" height="18" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="342.0" y="209.5" text-anchor="middle" class="tag" fill="#1d4ed8">ZERO DOWNTIME</text>
+    <!-- Pillar 03: DATA & LAKEHOUSE -->
+    <rect x="460" y="50" width="196" height="174" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.15"/>
+    <rect x="460" y="50" width="196" height="4" rx="2" fill="#0891b2"/>
+    <rect x="474" y="64" width="26" height="24" rx="6" fill="#cffafe" stroke="#0891b2" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="487" cy="71.5" rx="6.5" ry="2.3" fill="none" stroke="#0891b2" stroke-width="1.5"/><path d="M 480.5 71.5 L 480.5 80.5 A 6.5 2.3 0 0 0 493.5 80.5 L 493.5 71.5" fill="none" stroke="#0891b2" stroke-width="1.5"/><path d="M 480.5 76.0 A 6.5 2.3 0 0 0 493.5 76.0" fill="none" stroke="#0891b2" stroke-width="1.3"/>
+    <text x="642" y="79" text-anchor="end" class="num" fill="#0891b2">03</text>
+    <text x="474" y="103" class="ctitle">DATA &amp; LAKEHOUSE</text>
+    <text x="474" y="116" class="csub">Pipelines &amp; LGPD</text>
+    <line x1="474" y1="122" x2="642" y2="122" stroke="#cbd5e1" stroke-width="0.8" opacity="0.65"/>
+    <circle cx="476" cy="134.5" r="2" fill="#0891b2"/><text x="484" y="138" class="item">AWS Glue, S3 &amp; Lambda</text>
+      <circle cx="476" cy="151.0" r="2" fill="#0891b2"/><text x="484" y="154.5" class="item">PySpark &amp; Athena</text>
+      <circle cx="476" cy="167.5" r="2" fill="#0891b2"/><text x="484" y="171.0" class="item">Delta Lake → Iceberg</text>
+      <circle cx="476" cy="184.0" r="2" fill="#0891b2"/><text x="484" y="187.5" class="item">Raw to Analytics Catalog</text>
+    <rect x="474" y="197" width="168" height="18" rx="4" fill="#cffafe" stroke="#0891b2" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="558.0" y="209.5" text-anchor="middle" class="tag" fill="#0891b2">8,000+ EMPLOYEES</text>
+    <!-- Pillar 04: AI & FINOPS -->
+    <rect x="676" y="50" width="196" height="174" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.15"/>
+    <rect x="676" y="50" width="196" height="4" rx="2" fill="#059669"/>
+    <rect x="690" y="64" width="26" height="24" rx="6" fill="#d1fae5" stroke="#059669" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="703" cy="76.0" r="2.6" fill="#059669"/><circle cx="696.5" cy="71.0" r="1.8" fill="none" stroke="#059669" stroke-width="1.3"/><circle cx="709.5" cy="71.0" r="1.8" fill="none" stroke="#059669" stroke-width="1.3"/><circle cx="703" cy="82.5" r="1.8" fill="none" stroke="#059669" stroke-width="1.3"/><path d="M 698 72.1 L 701 74.5 M 708 72.1 L 705 74.5 M 703 78.7 L 703 80.6" stroke="#059669" stroke-width="1.2"/>
+    <text x="858" y="79" text-anchor="end" class="num" fill="#059669">04</text>
+    <text x="690" y="103" class="ctitle">AI &amp; FINOPS</text>
+    <text x="690" y="116" class="csub">Governed Agents</text>
+    <line x1="690" y1="122" x2="858" y2="122" stroke="#cbd5e1" stroke-width="0.8" opacity="0.65"/>
+    <circle cx="692" cy="134.5" r="2" fill="#059669"/><text x="700" y="138" class="item">Multi-agent Workflows</text>
+      <circle cx="692" cy="151.0" r="2" fill="#059669"/><text x="700" y="154.5" class="item">Prompt &amp; Response Cache</text>
+      <circle cx="692" cy="167.5" r="2" fill="#059669"/><text x="700" y="171.0" class="item">Tiered Model Routing</text>
+      <circle cx="692" cy="184.0" r="2" fill="#059669"/><text x="700" y="187.5" class="item">Hard-Sandboxed BYOC</text>
+    <rect x="690" y="197" width="168" height="18" rx="4" fill="#d1fae5" stroke="#059669" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="774.0" y="209.5" text-anchor="middle" class="tag" fill="#059669">1.14B+ TOKENS</text>
+
+    <line x1="126.0" y1="224" x2="126.0" y2="244" stroke="#94b4d4" stroke-width="1.6"/>    <line class="vflow" x1="126.0" y1="224" x2="126.0" y2="244" stroke="#0284c7" stroke-width="1.6"/>    <circle r="2.6" fill="#0284c7"><animateMotion dur="2.0s" begin="0.0s" repeatCount="indefinite" path="M 126.0 244 L 126.0 224"/></circle>
+    <line x1="342.0" y1="224" x2="342.0" y2="244" stroke="#94b4d4" stroke-width="1.6"/>    <line class="vflow" x1="342.0" y1="224" x2="342.0" y2="244" stroke="#1d4ed8" stroke-width="1.6"/>    <circle r="2.6" fill="#1d4ed8"><animateMotion dur="2.2s" begin="0.4s" repeatCount="indefinite" path="M 342.0 244 L 342.0 224"/></circle>
+    <line x1="558.0" y1="224" x2="558.0" y2="244" stroke="#94b4d4" stroke-width="1.6"/>    <line class="vflow" x1="558.0" y1="224" x2="558.0" y2="244" stroke="#0891b2" stroke-width="1.6"/>    <circle r="2.6" fill="#0891b2"><animateMotion dur="2.1s" begin="0.8s" repeatCount="indefinite" path="M 558.0 244 L 558.0 224"/></circle>
+    <line x1="774.0" y1="224" x2="774.0" y2="244" stroke="#94b4d4" stroke-width="1.6"/>    <line class="vflow" x1="774.0" y1="224" x2="774.0" y2="244" stroke="#059669" stroke-width="1.6"/>    <circle r="2.6" fill="#059669"><animateMotion dur="1.9s" begin="1.2s" repeatCount="indefinite" path="M 774.0 244 L 774.0 224"/></circle>
+
+    <rect x="28" y="244" width="844" height="38" rx="9" fill="#eef4fb" stroke="#bdd0e6" stroke-width="1.2"/>
+    <line class="hflow" x1="36" y1="244" x2="864" y2="244" stroke="url(#vbar-light)" stroke-width="1.6" opacity="0.85"/>
+    <circle r="2.6" fill="#0284c7">
+      <animateMotion dur="5.2s" repeatCount="indefinite" path="M 38 244 L 862 244"/>
+    </circle>
+
+    <text x="44" y="266.5" class="bus-lbl">FOUNDATION</text>
+    <line x1="126" y1="253" x2="126" y2="273" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="146" y="266.5" class="bus-txt">IAM (OAuth2 / Keycloak)</text>
+    <circle cx="298" cy="263" r="2" fill="#64748b" opacity="0.7"/>
+    <text x="318" y="266.5" class="bus-txt">Observability (Datadog · Grafana · Graylog · AlertManager)</text>
+    <circle cx="666" cy="263" r="2" fill="#64748b" opacity="0.7"/>
+    <text x="686" y="266.5" class="bus-txt">Team Topologies · Tech Lead</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="898.5" height="298.5" rx="13.5" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+</svg>
